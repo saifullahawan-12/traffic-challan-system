@@ -1,0 +1,17 @@
+Copyright © 2025 Saifullah Awan
+
+Permission is hereby granted to any person to view and use this project and its source code **for personal and non-commercial purposes only**.
+
+You are **not allowed to**:
+- Modify the source code
+- Redistribute or copy it
+- Use it in commercial or academic submissions
+- Remove author credits
+
+If you wish to modify, redistribute, or use this project for educational, commercial, or derivative purposes, **you must purchase a license or obtain written permission** from the author.
+
+Contact: saifullahawan939@gmail.com
+
+Unauthorized use, copying, or redistribution of this project is strictly prohibited and may result in legal action.
+
+
